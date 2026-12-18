@@ -1,0 +1,126 @@
+{
+  "sample_id": "sample_02_clarified_request",
+  "request": {
+    "role": "Python Backend Developer",
+    "location": "Bengaluru, India",
+    "seniority": "any",
+    "work_mode": "any",
+    "currency": "INR",
+    "salary_period": "yearly"
+  },
+  "execution_status": "report_completed",
+  "tool_call_count": 1,
+  "retrieved_posting_count": 43,
+  "relevance_metrics": {
+    "retrieved_count": 43,
+    "eligible_count": 24,
+    "rejected_count": 19,
+    "relevance_rate": 0.558
+  },
+  "retrieval_metadata": {
+    "minimum_required": 25,
+    "sufficient": false,
+    "search_attempt": 2
+  },
+  "final_brief": {
+    "summary": "Analysis of 24 job postings for Python Backend Developers in Bengaluru reveals a focus on AI, LLM, and RAG technologies alongside foundational requirements for REST API development. Candidates are frequently expected to demonstrate proficiency in cloud platforms such as AWS and Azure to support backend engineering tasks.",
+    "salary_disclosure_rate": 0.0,
+    "insights": [
+      {
+        "claim": "There is a strong demand for Python developers with expertise in AI, LLMs, and RAG technologies.",
+        "confidence": "high",
+        "posting_count": 9,
+        "sample_size": 24,
+        "evidence_posting_ids": [
+          "5938642133",
+          "5975007162",
+          "5988266558",
+          "5989224314",
+          "5989812679",
+          "5989812732",
+          "5989814261",
+          "5990726093",
+          "6001181645"
+        ],
+        "explanation": "Multiple job postings explicitly list AI/ML, LLM, and RAG as core requirements for backend engineering roles."
+      },
+      {
+        "claim": "Backend development roles frequently require cloud platform proficiency, specifically AWS and Azure.",
+        "confidence": "high",
+        "posting_count": 5,
+        "sample_size": 24,
+        "evidence_posting_ids": [
+          "5938642133",
+          "5975254253",
+          "5983733904",
+          "5985835763",
+          "6003041426"
+        ],
+        "explanation": "Several postings emphasize cloud-native development and integration with services like AWS S3/Lambda or Azure Service Bus/App Services."
+      },
+      {
+        "claim": "REST API development is a foundational requirement for Python backend roles.",
+        "confidence": "high",
+        "posting_count": 6,
+        "sample_size": 24,
+        "evidence_posting_ids": [
+          "5968538235",
+          "5982634614",
+          "5982634625",
+          "5991074651",
+          "5994571600",
+          "6003041426"
+        ],
+        "explanation": "The majority of backend-focused postings explicitly mention the design, build, and maintenance of RESTful APIs."
+      }
+    ],
+    "recommendations": {
+      "suggested_job_title": "Python Backend Developer",
+      "salary_band": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "INR",
+        "period": "yearly",
+        "evidence_count": 0
+      },
+      "top_skills": [
+        "python",
+        "django",
+        "aws",
+        "azure",
+        "fastapi"
+      ]
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "The requirement for specialized expertise in AI, LLMs, and RAG, combined with the need for cloud-native skills, creates a competitive landscape for candidates. This assessment is limited by the small sample size and potential sampling bias toward AI-specialized roles.",
+    "run_notes": {
+      "questions_asked": [
+        "Which engineering or professional discipline do you mean?"
+      ],
+      "answers_given": {
+        "role": "Python Backend Developer"
+      },
+      "postings_analyzed": 24,
+      "assumptions": [],
+      "limitations": [
+        "24 postings had salary periods that did not match the requested period.",
+        "Maximum search retries exhausted. Continuing with the available relevant postings.",
+        "Some postings are duplicates, which may inflate the perceived demand for specific roles.",
+        "The dataset is limited to job postings primarily located in Bangalore, which may not reflect global trends.",
+        "The retrieved postings do not meet the minimum relevance threshold of 25.",
+        "The sample size is small and heavily skewed toward backend and AI-specialized roles."
+      ],
+      "search_attempts": 3
+    }
+  },
+  "clarification_interaction": {
+    "initial_role": "Engineer",
+    "prompt": "{'type': 'clarification_required', 'message': 'Please clarify your hiring request.', 'questions': [{'question_id': 'role', 'question': 'Which engineering or professional discipline do you mean?', 'reason': 'The supplied role is too broad to identify relevant postings.'}]}",
+    "answer": "Python Backend Developer"
+  },
+  "warnings": [
+    "The retrieved postings do not meet the minimum relevance threshold of 25.",
+    "Maximum search retries exhausted. Continuing with the available relevant postings."
+  ],
+  "errors": []
+}

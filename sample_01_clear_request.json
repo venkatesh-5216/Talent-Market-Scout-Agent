@@ -1,0 +1,170 @@
+{
+  "sample_id": "sample_01_clear_request",
+  "request": {
+    "role": "Python Developer",
+    "location": "Bengaluru, India",
+    "seniority": "any",
+    "work_mode": "any",
+    "currency": "INR",
+    "salary_period": "yearly"
+  },
+  "execution_status": "report_completed",
+  "tool_call_count": 1,
+  "retrieved_posting_count": 100,
+  "relevance_metrics": {
+    "retrieved_count": 100,
+    "eligible_count": 86,
+    "rejected_count": 14,
+    "relevance_rate": 0.86
+  },
+  "retrieval_metadata": {
+    "minimum_required": 25,
+    "sufficient": true,
+    "search_attempt": 0
+  },
+  "final_brief": {
+    "summary": "The analyzed dataset of 86 job postings in Bengaluru highlights a focus on Python for backend development, data engineering, and AI-integrated roles. Requirements frequently include proficiency in frameworks like Django and FastAPI, alongside cloud-native skills and expertise in Generative AI technologies.",
+    "salary_disclosure_rate": 0.0,
+    "insights": [
+      {
+        "claim": "High demand for Python developers with expertise in AI/ML, Generative AI, and Agentic AI.",
+        "confidence": "high",
+        "posting_count": 8,
+        "sample_size": 86,
+        "evidence_posting_ids": [
+          "5973690652",
+          "5984679553",
+          "5988266558",
+          "5989224314",
+          "5996026966",
+          "5999172717",
+          "6001244689",
+          "6001244808"
+        ],
+        "explanation": "Numerous postings explicitly require experience with LLM integrations, RAG applications, and Agentic AI frameworks, indicating a shift toward AI-augmented development roles."
+      },
+      {
+        "claim": "Strong preference for backend development proficiency using Python frameworks.",
+        "confidence": "high",
+        "posting_count": 12,
+        "sample_size": 86,
+        "evidence_posting_ids": [
+          "5968538235",
+          "5974085285",
+          "5975059785",
+          "5975059800",
+          "5975059866",
+          "5984617328",
+          "5991325821",
+          "5992378152",
+          "5994548663",
+          "5998961193",
+          "5999731546",
+          "6003041426"
+        ],
+        "explanation": "A significant portion of the roles focus on backend architecture, REST API development, and microservices using Django, Flask, or FastAPI."
+      },
+      {
+        "claim": "Demand for full-stack developers combining Python with frontend technologies like React and Angular.",
+        "confidence": "medium",
+        "posting_count": 7,
+        "sample_size": 86,
+        "evidence_posting_ids": [
+          "5966845516",
+          "5969016690",
+          "5977136604",
+          "5979611512",
+          "5983733904",
+          "5996912898",
+          "6002564377"
+        ],
+        "explanation": "Several postings require candidates to manage both backend Python services and frontend interfaces, specifically mentioning React or Angular."
+      },
+      {
+        "claim": "High demand for Generative AI and Agentic AI engineering expertise.",
+        "confidence": "high",
+        "posting_count": 5,
+        "sample_size": 86,
+        "evidence_posting_ids": [
+          "5991932968",
+          "5993596813",
+          "5996916368",
+          "6001244707",
+          "6002068576"
+        ],
+        "explanation": "Multiple roles specifically request experience with LLMs, RAG frameworks, LangChain, LangGraph, and multi-agent system design."
+      },
+      {
+        "claim": "Strong preference for Python as the primary language for data engineering and AI development.",
+        "confidence": "high",
+        "posting_count": 7,
+        "sample_size": 86,
+        "evidence_posting_ids": [
+          "5971046840",
+          "5988852659",
+          "5989222309",
+          "5990448034",
+          "5996260435",
+          "5996916470",
+          "5998252628"
+        ],
+        "explanation": "Python is consistently cited as a mandatory requirement for data pipeline development, ETL processes, and AI/ML integration."
+      },
+      {
+        "claim": "Cloud-native skills, particularly AWS and Azure, are critical for backend and data engineering roles.",
+        "confidence": "high",
+        "posting_count": 7,
+        "sample_size": 86,
+        "evidence_posting_ids": [
+          "5969247097",
+          "5976089479",
+          "5988852659",
+          "5989222309",
+          "5991932968",
+          "5994786835",
+          "5996916470"
+        ],
+        "explanation": "Job descriptions frequently require experience with cloud platforms for infrastructure automation, data storage, and service deployment."
+      }
+    ],
+    "recommendations": {
+      "suggested_job_title": "Python Developer",
+      "salary_band": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "INR",
+        "period": "yearly",
+        "evidence_count": 0
+      },
+      "top_skills": [
+        "python",
+        "sql",
+        "django",
+        "generative ai / llm",
+        "fastapi"
+      ]
+    },
+    "hiring_outlook": "Hard to fill",
+    "hiring_outlook_reason": "The requirement for specialized skill combinations, such as Python backend development paired with Generative AI, RAG frameworks, and cloud-native infrastructure, creates a complex candidate profile. Furthermore, the dataset's concentration among specific recruiters and the diverse range of job titles suggest that finding candidates who meet these multifaceted technical criteria may be challenging.",
+    "run_notes": {
+      "questions_asked": [],
+      "answers_given": {},
+      "postings_analyzed": 86,
+      "assumptions": [],
+      "limitations": [
+        "36 postings had salary periods that did not match the requested period.",
+        "50 postings had salary periods that did not match the requested period.",
+        "Geographic focus is limited to Bangalore, which may not reflect broader national labor market trends.",
+        "Job titles are inconsistent, ranging from 'Python Developer' to 'Senior Gen AI Engineer', making it difficult to standardize role levels.",
+        "Some job postings contain overlapping requirements, which may skew the perceived frequency of specific skills.",
+        "The analysis does not account for salary data or specific years of experience requirements beyond general observations.",
+        "The dataset is heavily skewed toward a single recruiter (VY SYSTEMS PRIVATE LIMITED), which may over-represent specific skill combinations like Java/Angular/Python.",
+        "The dataset is limited to a small sample of job postings in Bangalore, which may not represent the entire labor market."
+      ],
+      "search_attempts": 1
+    }
+  },
+  "clarification_interaction": null,
+  "warnings": [],
+  "errors": []
+}
